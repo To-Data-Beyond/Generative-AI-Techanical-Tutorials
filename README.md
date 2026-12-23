@@ -31,6 +31,8 @@ Companion notebooks and code for To Data & Beyond's hands-on generative AI tutor
 
 | Topic | Blog | Notebook | Video Tutorial |
 | --- | --- | --- | --- |
+| **How I Use Claude Code, Gemini, and Codex from One Interface with Bifrost CLI** | [Tutorial](https://todatabeyond.com/blog/how-i-use-claude-code-gemini-and-codex-from-one-interface-with-bifrost-cli) | [Notebook](./Bifrost_CLI_One_Interface.ipynb) | — |
+| **Claude Code — MEMORY.md: Everything You Need to Know and How to Get Started** | [Tutorial](https://todatabeyond.com/blog/claude-code-memory-md-everything-you-need-to-know-and-how-to-get-started) | [Notebook](./Claude_Code_Auto_Memory.ipynb) | — |
 | **Hands-On Direct Preference Optimization: From PPO to DPO** | [Tutorial](https://todatabeyond.com/blog/hands-on-direct-preference-optimization-from-ppo-to-dpo) | [Notebook](./series/preference-tuning/Direct_Preference_Optimization.ipynb) | — |
 | **Building a Multimodal Agentic Application with CrewAI: Part 2** | [Tutorial](https://todatabeyond.com/blog/building-a-multimodal-agentic-application-with-crewai-part-2) | [Notebook](./series/multimodal-agentic-workflow/Part_2_Workflow.ipynb) | — |
 | **Building a Multimodal Agentic Application with CrewAI: Part 1** | [Tutorial](https://todatabeyond.com/blog/building-a-multimodal-agentic-application-with-crewai-part-1) | [Notebook](./series/multimodal-agentic-workflow/Part_1_Setup.ipynb) | — |
