@@ -1,7 +1,8 @@
 # Generative-AI-Techanical-Tutorials #
 
-Companion notebooks and code for To Data & Beyond's hands-on generative AI tutorials.
+Companion notebooks and code for the hands-on generative AI tutorials on [To Data & Beyond](https://todatabeyond.com). Each notebook below links to its full tutorial. The site also has the [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses).
 
+[![Website](https://img.shields.io/badge/todatabeyond.com-%230b2a5b.svg?style=for-the-badge&logoColor=white)](https://todatabeyond.com)
 [![Substack](https://img.shields.io/badge/Substack-%23006f5c.svg?style=for-the-badge&logo=substack&logoColor=FF6719)](https://youssefh.substack.com/)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@ToDataBeyond)
 
@@ -138,7 +139,6 @@ Companion notebooks and code for To Data & Beyond's hands-on generative AI tutor
 | **Hands-On Introduction to Open AI Function Calling** | [Tutorial](https://todatabeyond.com/blog/hands-on-introduction-to-open-ai-function-calling) | [Notebook](./OpenAI_Function_Calling_Hands_On.ipynb) · [Colab](https://colab.research.google.com/github/To-Data-Beyond/Generative-AI-Techanical-Tutorials/blob/main/OpenAI_Function_Calling_Hands_On.ipynb) | — |
 | **Practical Guide to Task Automation using ChatGPT & Python** | [Tutorial](https://todatabeyond.com/blog/practical-guide-to-task-automation-using-chatgpt-and-python) | [Notebook](./ChatGPT_Python_Task_Automation.ipynb) · [Colab](https://colab.research.google.com/github/To-Data-Beyond/Generative-AI-Techanical-Tutorials/blob/main/ChatGPT_Python_Task_Automation.ipynb) | — |
 | **Prompt Engineering** | [Series contents](./series/prompt-engineering/README.md) | [Notebooks](./series/prompt-engineering/) | Twelve guides: foundations through validation, customer-service workflows and evaluation |
-| **How to Scrape JavaScript-Heavy Websites for LLM Pipelines with Cloudflare Browser Rendering** | [Article](https://medium.com/towards-artificial-intelligence/hands-on-langchain-for-llm-applications-development-prompt-templates-fb81450dcefe?sk=585a90124ebcfeb2277ec4f8121bb17b) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1XQ67eFkys89le7vvZu7zwyVo1QbytSqw?usp=sharing) | — |
 
 Each series folder owns its notebooks and its detailed table of contents. When a
 series article moves from Medium to todatabeyond.com, update the corresponding
