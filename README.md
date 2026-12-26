@@ -32,6 +32,7 @@ Companion notebooks and code for the hands-on generative AI tutorials on [To Dat
 
 | Topic | Blog | Notebook | Video Tutorial |
 | --- | --- | --- | --- |
+| **End-to-End Data Science Project, Beginner Version: Part 1** | [Tutorial](https://todatabeyond.com/blog/end-to-end-data-science-project-beginner-version-part-1) | [Notebook](./End_to_End_Data_Science_Project_Part_1.ipynb) | — |
 | **How I Use Claude Code, Gemini, and Codex from One Interface with Bifrost CLI** | [Tutorial](https://todatabeyond.com/blog/how-i-use-claude-code-gemini-and-codex-from-one-interface-with-bifrost-cli) | [Notebook](./Bifrost_CLI_One_Interface.ipynb) | — |
 | **Claude Code — MEMORY.md: Everything You Need to Know and How to Get Started** | [Tutorial](https://todatabeyond.com/blog/claude-code-memory-md-everything-you-need-to-know-and-how-to-get-started) | [Notebook](./Claude_Code_Auto_Memory.ipynb) | — |
 | **Hands-On Direct Preference Optimization: From PPO to DPO** | [Tutorial](https://todatabeyond.com/blog/hands-on-direct-preference-optimization-from-ppo-to-dpo) | [Notebook](./series/preference-tuning/Direct_Preference_Optimization.ipynb) | — |
